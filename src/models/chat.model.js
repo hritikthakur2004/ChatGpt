@@ -15,7 +15,9 @@ const chatSchema = mongoose.Schema({
         default:Date.now
     }
 },
-{   timestamps:true})
+{ 
+      timestamps:true
+})
 const userChatModel = mongoose.model("chat",chatSchema)
 
 module.exports = userChatModel;  
